@@ -72,6 +72,7 @@
 | dataKey     | string   | 仅适用select单选，取值方式为`selected[datakey]` |
 | linkageText | function | `mutil-select`和`select`都适用，取值方法        |
 <br/>
+
 ### 值为linkageHiddenKey时
 
 | 值               | 类型     | 说明                                                                                           |
