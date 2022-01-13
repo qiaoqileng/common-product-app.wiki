@@ -26,6 +26,8 @@
 | textarea | 多行输入框        |
 | button   | 按钮              |
 | select   | 当选select        |
+|mutil-select|多选select|
+| attach   | 附件上传        |
 
 ## option.type等于input特有参数
 | 值        | 类型   | 备注                    |
